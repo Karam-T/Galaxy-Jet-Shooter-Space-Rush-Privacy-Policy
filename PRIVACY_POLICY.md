@@ -1,7 +1,7 @@
 # Privacy Policy — Get Shooter: Space Rush
 Last Updated: 09 December 2025
 
-Galaxy jet Shooter: Space Rush is a simple casual game with no login, no account system, and no personal information required from the player. The game is suitable for ages 8+ and contains no violence.
+Galaxy jet Shooter: Space Rush is a simple casual game with no login, no account system, and no personal information required from the player. The game is suitable for ages 3+ and contains no violence.
 
 ## Information We Collect
 The game itself does not collect any personal data directly.
